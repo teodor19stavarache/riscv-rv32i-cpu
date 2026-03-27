@@ -148,7 +148,7 @@ It tests the complete data flow: immediate loading → arithmetic → store to m
 - Single-cycle only (no pipeline)
 - Word-aligned memory access only (no LB/LH/SB/SH)
 - No JALR support
-- Branch logic uses only the zero flag — BNE/BGE/BGEU require additional logic to function correctly
+
 
 ## License
 
